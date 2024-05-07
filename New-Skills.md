@@ -1,4 +1,4 @@
-## Responsive images
+## Performance images
 
 Tijdens de presentatie vandaag (24-4-2024) hebben we een les gekregen over performance met images, dit ben ik zelf gaan uittesten. Dit zijn mijn bevindingen.
 
